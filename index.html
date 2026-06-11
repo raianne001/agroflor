@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroViva - Sustentabilidade na Agricultura</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-leaf"></i> Agro<span>Viva</span>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#praticas">Práticas</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero-section">
+        <div class="hero-content">
+            <h1>O Futuro da Agricultura é Sustentável</h1>
+            <p>Cultivando a terra com respeito ao meio ambiente para garantir o alimento das próximas gerações.</p>
+            <a href="#praticas" class="btn-principal">Conhecer Práticas</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="content-section">
+        <h2>Sobre a Agricultura Sustentável</h2>
+        <div class="grid-2">
+            <div>
+                <p>A agricultura sustentável baseia-se em três pilares principais: a preservação ambiental, a justiça social e a viabilidade econômica. Mais do que produzir alimentos, o objetivo é proteger a biodiversidade e os recursos naturais.</p>
+                <p>Ao adotar métodos que não esgotam o solo e economizam água, garantimos um ecossistema equilibrado e alimentos mais saudáveis para todos.</p>
+            </div>
+            <div class="destaque-box">
+                <h3>Por que mudar?</h3>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> Redução da pegada de carbono</li>
+                    <li><i class="fa-solid fa-check"></i> Preservação de polinizadores (abelhas)</li>
+                    <li><i class="fa-solid fa-check"></i> Conservação dos lençóis freáticos</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="praticas" class="content-section bg-light">
+        <h2>Práticas Essenciais</h2>
+        <div class="cards-container">
+            <div class="card">
+                <i class="fa-solid fa-droplet icon-card"></i>
+                <h3>Manejo de Água</h3>
+                <p>Sistemas de irrigação por gotejamento e captação de água da chuva reduzem o desperdício drasticamente.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-seedling icon-card"></i>
+                <h3>Rotação de Culturas</h3>
+                <p>Alternar as espécies plantadas ajuda a manter os nutrientes do solo sem o uso excessivo de químicos.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-bug-slash icon-card"></i>
+                <h3>Controle Biológico</h3>
+                <p>Uso de predadores naturais para combater pragas, eliminando a necessidade de pesticidas tóxicos.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="content-section">
+        <h2>Junte-se ao Movimento</h2>
+        <p class="sub-center">Quer saber como aplicar essas práticas ou apoiar produtores locais? Entre em contato.</p>
+        <form class="contato-form" onsubmit="event.preventDefault(); alert('Mensagem enviada com sucesso!');">
+            <input type="text" placeholder="Seu Nome" required>
+            <input type="email" placeholder="Seu E-mail" required>
+            <textarea placeholder="Sua Mensagem" rows="5" required></textarea>
+            <button type="submit" class="btn-principal">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 AgroViva. Desenvolvido para um futuro mais verde.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
